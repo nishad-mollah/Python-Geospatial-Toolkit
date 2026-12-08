@@ -1,0 +1,13 @@
+# Python and local environments
+__pycache__/
+*.py[cod]
+.venv/
+.ipynb_checkpoints/
+.env
+.env.*
+# Local inputs and generated files
+/data/
+/outputs/
+/private/
+report.json
+.coverage
